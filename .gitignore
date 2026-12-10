@@ -1,0 +1,16 @@
+build/
+build-*/
+*.user
+*.qm
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+tw_weather_history.csv
+.vscode/
+.idea/
+
+config.ini
+_full_version_backup/
+*.autosave
+.qtcreator/
+tests/

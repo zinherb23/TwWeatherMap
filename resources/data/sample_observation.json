@@ -1,0 +1,908 @@
+{
+ "success": "true",
+ "result": {
+  "resource_id": "O-A0003-001",
+  "fields": [
+   {
+    "id": "StationName",
+    "type": "String"
+   },
+   {
+    "id": "StationId",
+    "type": "String"
+   },
+   {
+    "id": "CoordinateName",
+    "type": "String"
+   },
+   {
+    "id": "CoordinateFormat",
+    "type": "String"
+   },
+   {
+    "id": "StationLatitude",
+    "type": "String"
+   },
+   {
+    "id": "StationLongitude",
+    "type": "String"
+   },
+   {
+    "id": "StationAltitude",
+    "type": "String"
+   },
+   {
+    "id": "CountyName",
+    "type": "String"
+   },
+   {
+    "id": "TownName",
+    "type": "String"
+   },
+   {
+    "id": "CountyCode",
+    "type": "String"
+   },
+   {
+    "id": "TownCode",
+    "type": "String"
+   },
+   {
+    "id": "Weather",
+    "type": "String"
+   },
+   {
+    "id": "VisibilityDescription",
+    "type": "String"
+   },
+   {
+    "id": "SunshineDuration",
+    "type": "String"
+   },
+   {
+    "id": "Precipitation",
+    "type": "String"
+   },
+   {
+    "id": "WindDirection",
+    "type": "String"
+   },
+   {
+    "id": "WindSpeed",
+    "type": "String"
+   },
+   {
+    "id": "AirTemperature",
+    "type": "String"
+   },
+   {
+    "id": "RelativeHumidity",
+    "type": "String"
+   },
+   {
+    "id": "AirPressure",
+    "type": "String"
+   },
+   {
+    "id": "UVIndex",
+    "type": "String"
+   },
+   {
+    "id": "PeakGustSpeed",
+    "type": "String"
+   },
+   {
+    "id": "DateTime",
+    "type": "DateTime"
+   }
+  ]
+ },
+ "records": {
+  "Station": [
+   {
+    "StationName": "陽明山",
+    "StationId": "466930",
+    "ObsTime": {
+     "DateTime": "2026-09-07T21:20:00+08:00"
+    },
+    "GeoInfo": {
+     "Coordinates": [
+      {
+       "CoordinateName": "TWD67",
+       "CoordinateFormat": "decimal degrees",
+       "StationLatitude": "25.163878",
+       "StationLongitude": "121.536347"
+      },
+      {
+       "CoordinateName": "WGS84",
+       "CoordinateFormat": "decimal degrees",
+       "StationLatitude": "25.162078",
+       "StationLongitude": "121.544547"
+      }
+     ],
+     "StationAltitude": "409.0",
+     "CountyName": "臺北市",
+     "TownName": "士林區",
+     "CountyCode": "00000",
+     "TownCode": "00000000"
+    },
+    "WeatherElement": {
+     "Weather": "陰",
+     "VisibilityDescription": ">30",
+     "SunshineDuration": "5.1",
+     "Now": {
+      "Precipitation": "0.5"
+     },
+     "WindDirection": "30.0",
+     "WindSpeed": "2.4",
+     "AirTemperature": "18.9",
+     "RelativeHumidity": "89",
+     "AirPressure": "968.6",
+     "UVIndex": "0",
+     "GustInfo": {
+      "PeakGustSpeed": "3.2",
+      "Occurred_at": {
+       "WindDirection": "210.0",
+       "DateTime": "2026-09-07T20:52:00+08:00"
+      }
+     },
+     "DailyExtreme": {
+      "DailyHigh": {
+       "TemperatureInfo": {
+        "AirTemperature": "29.5",
+        "Occurred_at": {
+         "DateTime": "2026-09-07T13:08:00+08:00"
+        }
+       }
+      },
+      "DailyLow": {
+       "TemperatureInfo": {
+        "AirTemperature": "22.1",
+        "Occurred_at": {
+         "DateTime": "2026-09-07T05:31:00+08:00"
+        }
+       }
+      }
+     }
+    }
+   },
+   {
+    "StationName": "臺中",
+    "StationId": "467490",
+    "ObsTime": {
+     "DateTime": "2026-09-07T21:20:00+08:00"
+    },
+    "GeoInfo": {
+     "Coordinates": [
+      {
+       "CoordinateName": "TWD67",
+       "CoordinateFormat": "decimal degrees",
+       "StationLatitude": "24.147536",
+       "StationLongitude": "120.675875"
+      },
+      {
+       "CoordinateName": "WGS84",
+       "CoordinateFormat": "decimal degrees",
+       "StationLatitude": "24.145736",
+       "StationLongitude": "120.684075"
+      }
+     ],
+     "StationAltitude": "84.0",
+     "CountyName": "臺中市",
+     "TownName": "北區",
+     "CountyCode": "00000",
+     "TownCode": "00000000"
+    },
+    "WeatherElement": {
+     "Weather": "晴",
+     "VisibilityDescription": ">30",
+     "SunshineDuration": "5.1",
+     "Now": {
+      "Precipitation": "0.0"
+     },
+     "WindDirection": "190.0",
+     "WindSpeed": "1.1",
+     "AirTemperature": "26.0",
+     "RelativeHumidity": "75",
+     "AirPressure": "1001.2",
+     "UVIndex": "0",
+     "GustInfo": {
+      "PeakGustSpeed": "3.2",
+      "Occurred_at": {
+       "WindDirection": "210.0",
+       "DateTime": "2026-09-07T20:52:00+08:00"
+      }
+     },
+     "DailyExtreme": {
+      "DailyHigh": {
+       "TemperatureInfo": {
+        "AirTemperature": "29.5",
+        "Occurred_at": {
+         "DateTime": "2026-09-07T13:08:00+08:00"
+        }
+       }
+      },
+      "DailyLow": {
+       "TemperatureInfo": {
+        "AirTemperature": "22.1",
+        "Occurred_at": {
+         "DateTime": "2026-09-07T05:31:00+08:00"
+        }
+       }
+      }
+     }
+    }
+   },
+   {
+    "StationName": "高雄",
+    "StationId": "467441",
+    "ObsTime": {
+     "DateTime": "2026-09-07T21:20:00+08:00"
+    },
+    "GeoInfo": {
+     "Coordinates": [
+      {
+       "CoordinateName": "TWD67",
+       "CoordinateFormat": "decimal degrees",
+       "StationLatitude": "22.732232",
+       "StationLongitude": "120.304316"
+      },
+      {
+       "CoordinateName": "WGS84",
+       "CoordinateFormat": "decimal degrees",
+       "StationLatitude": "22.730432",
+       "StationLongitude": "120.312516"
+      }
+     ],
+     "StationAltitude": "11.0",
+     "CountyName": "高雄市",
+     "TownName": "前鎮區",
+     "CountyCode": "00000",
+     "TownCode": "00000000"
+    },
+    "WeatherElement": {
+     "Weather": "晴",
+     "VisibilityDescription": ">30",
+     "SunshineDuration": "5.1",
+     "Now": {
+      "Precipitation": "0.0"
+     },
+     "WindDirection": "230.0",
+     "WindSpeed": "2.8",
+     "AirTemperature": "28.1",
+     "RelativeHumidity": "70",
+     "AirPressure": "1004.3",
+     "UVIndex": "0",
+     "GustInfo": {
+      "PeakGustSpeed": "3.2",
+      "Occurred_at": {
+       "WindDirection": "210.0",
+       "DateTime": "2026-09-07T20:52:00+08:00"
+      }
+     },
+     "DailyExtreme": {
+      "DailyHigh": {
+       "TemperatureInfo": {
+        "AirTemperature": "29.5",
+        "Occurred_at": {
+         "DateTime": "2026-09-07T13:08:00+08:00"
+        }
+       }
+      },
+      "DailyLow": {
+       "TemperatureInfo": {
+        "AirTemperature": "22.1",
+        "Occurred_at": {
+         "DateTime": "2026-09-07T05:31:00+08:00"
+        }
+       }
+      }
+     }
+    }
+   },
+   {
+    "StationName": "花蓮",
+    "StationId": "466990",
+    "ObsTime": {
+     "DateTime": "2026-09-07T21:20:00+08:00"
+    },
+    "GeoInfo": {
+     "Coordinates": [
+      {
+       "CoordinateName": "TWD67",
+       "CoordinateFormat": "decimal degrees",
+       "StationLatitude": "23.976928",
+       "StationLongitude": "121.605075"
+      },
+      {
+       "CoordinateName": "WGS84",
+       "CoordinateFormat": "decimal degrees",
+       "StationLatitude": "23.975128",
+       "StationLongitude": "121.613275"
+      }
+     ],
+     "StationAltitude": "16.1",
+     "CountyName": "花蓮縣",
+     "TownName": "花蓮市",
+     "CountyCode": "00000",
+     "TownCode": "00000000"
+    },
+    "WeatherElement": {
+     "Weather": "多雲",
+     "VisibilityDescription": ">30",
+     "SunshineDuration": "5.1",
+     "Now": {
+      "Precipitation": "0.0"
+     },
+     "WindDirection": "140.0",
+     "WindSpeed": "1.9",
+     "AirTemperature": "26.3",
+     "RelativeHumidity": "81",
+     "AirPressure": "1004.8",
+     "UVIndex": "0",
+     "GustInfo": {
+      "PeakGustSpeed": "3.2",
+      "Occurred_at": {
+       "WindDirection": "210.0",
+       "DateTime": "2026-09-07T20:52:00+08:00"
+      }
+     },
+     "DailyExtreme": {
+      "DailyHigh": {
+       "TemperatureInfo": {
+        "AirTemperature": "29.5",
+        "Occurred_at": {
+         "DateTime": "2026-09-07T13:08:00+08:00"
+        }
+       }
+      },
+      "DailyLow": {
+       "TemperatureInfo": {
+        "AirTemperature": "22.1",
+        "Occurred_at": {
+         "DateTime": "2026-09-07T05:31:00+08:00"
+        }
+       }
+      }
+     }
+    }
+   },
+   {
+    "StationName": "臺北",
+    "StationId": "466920",
+    "ObsTime": {
+     "DateTime": "2026-09-07T21:20:00+08:00"
+    },
+    "GeoInfo": {
+     "Coordinates": [
+      {
+       "CoordinateName": "TWD67",
+       "CoordinateFormat": "decimal degrees",
+       "StationLatitude": "25.039458",
+       "StationLongitude": "121.506653"
+      },
+      {
+       "CoordinateName": "WGS84",
+       "CoordinateFormat": "decimal degrees",
+       "StationLatitude": "25.037658",
+       "StationLongitude": "121.514853"
+      }
+     ],
+     "StationAltitude": "6.3",
+     "CountyName": "臺北市",
+     "TownName": "中正區",
+     "CountyCode": "00000",
+     "TownCode": "00000000"
+    },
+    "WeatherElement": {
+     "Weather": "晴",
+     "VisibilityDescription": ">30",
+     "SunshineDuration": "5.1",
+     "Now": {
+      "Precipitation": "0.0"
+     },
+     "WindDirection": "110.0",
+     "WindSpeed": "1.4",
+     "AirTemperature": "25.0",
+     "RelativeHumidity": "79",
+     "AirPressure": "1005.1",
+     "UVIndex": "0",
+     "GustInfo": {
+      "PeakGustSpeed": "3.2",
+      "Occurred_at": {
+       "WindDirection": "210.0",
+       "DateTime": "2026-09-07T20:52:00+08:00"
+      }
+     },
+     "DailyExtreme": {
+      "DailyHigh": {
+       "TemperatureInfo": {
+        "AirTemperature": "29.5",
+        "Occurred_at": {
+         "DateTime": "2026-09-07T13:08:00+08:00"
+        }
+       }
+      },
+      "DailyLow": {
+       "TemperatureInfo": {
+        "AirTemperature": "22.1",
+        "Occurred_at": {
+         "DateTime": "2026-09-07T05:31:00+08:00"
+        }
+       }
+      }
+     }
+    }
+   },
+   {
+    "StationName": "基隆",
+    "StationId": "466940",
+    "ObsTime": {
+     "DateTime": "2026-09-07T21:20:00+08:00"
+    },
+    "GeoInfo": {
+     "Coordinates": [
+      {
+       "CoordinateName": "TWD67",
+       "CoordinateFormat": "decimal degrees",
+       "StationLatitude": "25.135114",
+       "StationLongitude": "121.732275"
+      },
+      {
+       "CoordinateName": "WGS84",
+       "CoordinateFormat": "decimal degrees",
+       "StationLatitude": "25.133314",
+       "StationLongitude": "121.740475"
+      }
+     ],
+     "StationAltitude": "26.7",
+     "CountyName": "基隆市",
+     "TownName": "仁愛區",
+     "CountyCode": "00000",
+     "TownCode": "00000000"
+    },
+    "WeatherElement": {
+     "Weather": "晴",
+     "VisibilityDescription": ">30",
+     "SunshineDuration": "5.1",
+     "Now": {
+      "Precipitation": "0.0"
+     },
+     "WindDirection": "180.0",
+     "WindSpeed": "1.6",
+     "AirTemperature": "23.9",
+     "RelativeHumidity": "86",
+     "AirPressure": "1005.5",
+     "UVIndex": "0",
+     "GustInfo": {
+      "PeakGustSpeed": "3.2",
+      "Occurred_at": {
+       "WindDirection": "210.0",
+       "DateTime": "2026-09-07T20:52:00+08:00"
+      }
+     },
+     "DailyExtreme": {
+      "DailyHigh": {
+       "TemperatureInfo": {
+        "AirTemperature": "29.5",
+        "Occurred_at": {
+         "DateTime": "2026-09-07T13:08:00+08:00"
+        }
+       }
+      },
+      "DailyLow": {
+       "TemperatureInfo": {
+        "AirTemperature": "22.1",
+        "Occurred_at": {
+         "DateTime": "2026-09-07T05:31:00+08:00"
+        }
+       }
+      }
+     }
+    }
+   },
+   {
+    "StationName": "臺南",
+    "StationId": "467410",
+    "ObsTime": {
+     "DateTime": "2026-09-07T21:20:00+08:00"
+    },
+    "GeoInfo": {
+     "Coordinates": [
+      {
+       "CoordinateName": "TWD67",
+       "CoordinateFormat": "decimal degrees",
+       "StationLatitude": "22.995080",
+       "StationLongitude": "120.196720"
+      },
+      {
+       "CoordinateName": "WGS84",
+       "CoordinateFormat": "decimal degrees",
+       "StationLatitude": "22.993280",
+       "StationLongitude": "120.204920"
+      }
+     ],
+     "StationAltitude": "40.8",
+     "CountyName": "臺南市",
+     "TownName": "中西區",
+     "CountyCode": "00000",
+     "TownCode": "00000000"
+    },
+    "WeatherElement": {
+     "Weather": "晴",
+     "VisibilityDescription": ">30",
+     "SunshineDuration": "5.1",
+     "Now": {
+      "Precipitation": "0.0"
+     },
+     "WindDirection": "250.0",
+     "WindSpeed": "2.2",
+     "AirTemperature": "28.3",
+     "RelativeHumidity": "75",
+     "AirPressure": "1004.1",
+     "UVIndex": "0",
+     "GustInfo": {
+      "PeakGustSpeed": "3.2",
+      "Occurred_at": {
+       "WindDirection": "210.0",
+       "DateTime": "2026-09-07T20:52:00+08:00"
+      }
+     },
+     "DailyExtreme": {
+      "DailyHigh": {
+       "TemperatureInfo": {
+        "AirTemperature": "29.5",
+        "Occurred_at": {
+         "DateTime": "2026-09-07T13:08:00+08:00"
+        }
+       }
+      },
+      "DailyLow": {
+       "TemperatureInfo": {
+        "AirTemperature": "22.1",
+        "Occurred_at": {
+         "DateTime": "2026-09-07T05:31:00+08:00"
+        }
+       }
+      }
+     }
+    }
+   },
+   {
+    "StationName": "臺東",
+    "StationId": "467660",
+    "ObsTime": {
+     "DateTime": "2026-09-07T21:20:00+08:00"
+    },
+    "GeoInfo": {
+     "Coordinates": [
+      {
+       "CoordinateName": "TWD67",
+       "CoordinateFormat": "decimal degrees",
+       "StationLatitude": "22.754011",
+       "StationLongitude": "121.146386"
+      },
+      {
+       "CoordinateName": "WGS84",
+       "CoordinateFormat": "decimal degrees",
+       "StationLatitude": "22.752211",
+       "StationLongitude": "121.154586"
+      }
+     ],
+     "StationAltitude": "9.0",
+     "CountyName": "臺東縣",
+     "TownName": "臺東市",
+     "CountyCode": "00000",
+     "TownCode": "00000000"
+    },
+    "WeatherElement": {
+     "Weather": "多雲",
+     "VisibilityDescription": ">30",
+     "SunshineDuration": "5.1",
+     "Now": {
+      "Precipitation": "0.5"
+     },
+     "WindDirection": "160.0",
+     "WindSpeed": "2.0",
+     "AirTemperature": "25.7",
+     "RelativeHumidity": "85",
+     "AirPressure": "1004.6",
+     "UVIndex": "0",
+     "GustInfo": {
+      "PeakGustSpeed": "3.2",
+      "Occurred_at": {
+       "WindDirection": "210.0",
+       "DateTime": "2026-09-07T20:52:00+08:00"
+      }
+     },
+     "DailyExtreme": {
+      "DailyHigh": {
+       "TemperatureInfo": {
+        "AirTemperature": "29.5",
+        "Occurred_at": {
+         "DateTime": "2026-09-07T13:08:00+08:00"
+        }
+       }
+      },
+      "DailyLow": {
+       "TemperatureInfo": {
+        "AirTemperature": "22.1",
+        "Occurred_at": {
+         "DateTime": "2026-09-07T05:31:00+08:00"
+        }
+       }
+      }
+     }
+    }
+   },
+   {
+    "StationName": "阿里山",
+    "StationId": "467530",
+    "ObsTime": {
+     "DateTime": "2026-09-07T21:20:00+08:00"
+    },
+    "GeoInfo": {
+     "Coordinates": [
+      {
+       "CoordinateName": "TWD67",
+       "CoordinateFormat": "decimal degrees",
+       "StationLatitude": "23.510008",
+       "StationLongitude": "120.805042"
+      },
+      {
+       "CoordinateName": "WGS84",
+       "CoordinateFormat": "decimal degrees",
+       "StationLatitude": "23.508208",
+       "StationLongitude": "120.813242"
+      }
+     ],
+     "StationAltitude": "2413.4",
+     "CountyName": "嘉義縣",
+     "TownName": "阿里山鄉",
+     "CountyCode": "00000",
+     "TownCode": "00000000"
+    },
+    "WeatherElement": {
+     "Weather": "有霧",
+     "VisibilityDescription": ">30",
+     "SunshineDuration": "5.1",
+     "Now": {
+      "Precipitation": "1.5"
+     },
+     "WindDirection": "300.0",
+     "WindSpeed": "1.2",
+     "AirTemperature": "10.4",
+     "RelativeHumidity": "95",
+     "AirPressure": "756.8",
+     "UVIndex": "0",
+     "GustInfo": {
+      "PeakGustSpeed": "3.2",
+      "Occurred_at": {
+       "WindDirection": "210.0",
+       "DateTime": "2026-09-07T20:52:00+08:00"
+      }
+     },
+     "DailyExtreme": {
+      "DailyHigh": {
+       "TemperatureInfo": {
+        "AirTemperature": "29.5",
+        "Occurred_at": {
+         "DateTime": "2026-09-07T13:08:00+08:00"
+        }
+       }
+      },
+      "DailyLow": {
+       "TemperatureInfo": {
+        "AirTemperature": "22.1",
+        "Occurred_at": {
+         "DateTime": "2026-09-07T05:31:00+08:00"
+        }
+       }
+      }
+     }
+    }
+   },
+   {
+    "StationName": "玉山",
+    "StationId": "467550",
+    "ObsTime": {
+     "DateTime": "2026-09-07T21:20:00+08:00"
+    },
+    "GeoInfo": {
+     "Coordinates": [
+      {
+       "CoordinateName": "TWD67",
+       "CoordinateFormat": "decimal degrees",
+       "StationLatitude": "23.488980",
+       "StationLongitude": "120.951230"
+      },
+      {
+       "CoordinateName": "WGS84",
+       "CoordinateFormat": "decimal degrees",
+       "StationLatitude": "23.487180",
+       "StationLongitude": "120.959430"
+      }
+     ],
+     "StationAltitude": "3844.8",
+     "CountyName": "南投縣",
+     "TownName": "信義鄉",
+     "CountyCode": "00000",
+     "TownCode": "00000000"
+    },
+    "WeatherElement": {
+     "Weather": "有霧",
+     "VisibilityDescription": ">30",
+     "SunshineDuration": "5.1",
+     "Now": {
+      "Precipitation": "1.5"
+     },
+     "WindDirection": "280.0",
+     "WindSpeed": "5.6",
+     "AirTemperature": "2.2",
+     "RelativeHumidity": "100",
+     "AirPressure": "631.2",
+     "UVIndex": "0",
+     "GustInfo": {
+      "PeakGustSpeed": "3.2",
+      "Occurred_at": {
+       "WindDirection": "210.0",
+       "DateTime": "2026-09-07T20:52:00+08:00"
+      }
+     },
+     "DailyExtreme": {
+      "DailyHigh": {
+       "TemperatureInfo": {
+        "AirTemperature": "29.5",
+        "Occurred_at": {
+         "DateTime": "2026-09-07T13:08:00+08:00"
+        }
+       }
+      },
+      "DailyLow": {
+       "TemperatureInfo": {
+        "AirTemperature": "22.1",
+        "Occurred_at": {
+         "DateTime": "2026-09-07T05:31:00+08:00"
+        }
+       }
+      }
+     }
+    }
+   },
+   {
+    "StationName": "鞍部",
+    "StationId": "466910",
+    "ObsTime": {
+     "DateTime": "2026-09-07T21:20:00+08:00"
+    },
+    "GeoInfo": {
+     "Coordinates": [
+      {
+       "CoordinateName": "TWD67",
+       "CoordinateFormat": "decimal degrees",
+       "StationLatitude": "25.184386",
+       "StationLongitude": "121.521531"
+      },
+      {
+       "CoordinateName": "WGS84",
+       "CoordinateFormat": "decimal degrees",
+       "StationLatitude": "25.182586",
+       "StationLongitude": "121.529731"
+      }
+     ],
+     "StationAltitude": "825.8",
+     "CountyName": "臺北市",
+     "TownName": "北投區",
+     "CountyCode": "00000",
+     "TownCode": "00000000"
+    },
+    "WeatherElement": {
+     "Weather": "陰",
+     "VisibilityDescription": ">30",
+     "SunshineDuration": "5.1",
+     "Now": {
+      "Precipitation": "-990.0"
+     },
+     "WindDirection": "350.0",
+     "WindSpeed": "3.1",
+     "AirTemperature": "19.5",
+     "RelativeHumidity": "67",
+     "AirPressure": "921.4",
+     "UVIndex": "0",
+     "GustInfo": {
+      "PeakGustSpeed": "3.2",
+      "Occurred_at": {
+       "WindDirection": "210.0",
+       "DateTime": "2026-09-07T20:52:00+08:00"
+      }
+     },
+     "DailyExtreme": {
+      "DailyHigh": {
+       "TemperatureInfo": {
+        "AirTemperature": "29.5",
+        "Occurred_at": {
+         "DateTime": "2026-09-07T13:08:00+08:00"
+        }
+       }
+      },
+      "DailyLow": {
+       "TemperatureInfo": {
+        "AirTemperature": "22.1",
+        "Occurred_at": {
+         "DateTime": "2026-09-07T05:31:00+08:00"
+        }
+       }
+      }
+     }
+    }
+   },
+   {
+    "StationName": "南沙島",
+    "StationId": "469020",
+    "ObsTime": {
+     "DateTime": "2026-09-07T21:20:00+08:00"
+    },
+    "GeoInfo": {
+     "Coordinates": [
+      {
+       "CoordinateName": "TWD67",
+       "CoordinateFormat": "decimal degrees",
+       "StationLatitude": "10.372003",
+       "StationLongitude": "114.356086"
+      },
+      {
+       "CoordinateName": "WGS84",
+       "CoordinateFormat": "decimal degrees",
+       "StationLatitude": "10.370203",
+       "StationLongitude": "114.364286"
+      }
+     ],
+     "StationAltitude": "3.7",
+     "CountyName": "高雄市",
+     "TownName": "旗津區",
+     "CountyCode": "00000",
+     "TownCode": "00000000"
+    },
+    "WeatherElement": {
+     "Weather": "-99",
+     "VisibilityDescription": ">30",
+     "SunshineDuration": "5.1",
+     "Now": {
+      "Precipitation": "-99"
+     },
+     "WindDirection": "-99",
+     "WindSpeed": "-99",
+     "AirTemperature": "-99",
+     "RelativeHumidity": "-99",
+     "AirPressure": "-99",
+     "UVIndex": "-99",
+     "GustInfo": {
+      "PeakGustSpeed": "3.2",
+      "Occurred_at": {
+       "WindDirection": "210.0",
+       "DateTime": "2026-09-07T20:52:00+08:00"
+      }
+     },
+     "DailyExtreme": {
+      "DailyHigh": {
+       "TemperatureInfo": {
+        "AirTemperature": "29.5",
+        "Occurred_at": {
+         "DateTime": "2026-09-07T13:08:00+08:00"
+        }
+       }
+      },
+      "DailyLow": {
+       "TemperatureInfo": {
+        "AirTemperature": "22.1",
+        "Occurred_at": {
+         "DateTime": "2026-09-07T05:31:00+08:00"
+        }
+       }
+      }
+     }
+    }
+   }
+  ]
+ }
+}
