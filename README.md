@@ -48,7 +48,7 @@ src/
 resources/                 map picture and sample JSON (compiled into the .exe)
 ```
 
-Data flow:
+## Data flow:
 
 ```
 Refresh button ─► WeatherService::refresh() ─► (download runs in background)
